@@ -1,0 +1,26 @@
+{
+  "short_name": "현대 영업",
+  "name": "현대자동차 영업 통합 관리",
+  "description": "가망고객, 계약 진행, 수익 현황, 프로모션을 한 번에 관리",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#002C5F",
+  "background_color": "#002C5F",
+  "lang": "ko",
+  "categories": ["business", "productivity"]
+}

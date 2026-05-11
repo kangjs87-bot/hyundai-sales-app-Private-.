@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="80" fill="#002C5F"/>
+  <!-- H letter stylized -->
+  <rect x="120" y="140" width="48" height="232" rx="8" fill="white"/>
+  <rect x="344" y="140" width="48" height="232" rx="8" fill="white"/>
+  <rect x="120" y="232" width="272" height="48" rx="8" fill="white"/>
+  <!-- accent line -->
+  <rect x="120" y="400" width="272" height="6" rx="3" fill="#00AAD2"/>
+</svg>
